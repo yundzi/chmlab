@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="700" viewBox="0 0 760 700" role="img"><title>Длина интервала при заданном бюджете</title>
+<svg x="0" y="0" width="760" height="350">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Noto Sans, sans-serif" font-size="14" fill="#182d3b">
+<line x1="85.00" y1="280.26" x2="730.00" y2="280.26" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="285.26" text-anchor="end">10⁻⁷</text>
+<line x1="85.00" y1="248.66" x2="730.00" y2="248.66" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="253.66" text-anchor="end">10⁻⁶</text>
+<line x1="85.00" y1="217.06" x2="730.00" y2="217.06" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="222.06" text-anchor="end">10⁻⁵</text>
+<line x1="85.00" y1="185.46" x2="730.00" y2="185.46" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="190.46" text-anchor="end">10⁻⁴</text>
+<line x1="85.00" y1="153.86" x2="730.00" y2="153.86" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="158.86" text-anchor="end">10⁻³</text>
+<line x1="85.00" y1="122.26" x2="730.00" y2="122.26" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="127.26" text-anchor="end">10⁻²</text>
+<line x1="85.00" y1="90.66" x2="730.00" y2="90.66" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="95.66" text-anchor="end">10⁻¹</text>
+<line x1="85.00" y1="59.06" x2="730.00" y2="59.06" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="64.06" text-anchor="end">1</text>
+<line x1="124.09" y1="54.00" x2="124.09" y2="285.00" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="124.09" y="306.00" text-anchor="middle">10</text>
+<line x1="319.55" y1="54.00" x2="319.55" y2="285.00" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="319.55" y="306.00" text-anchor="middle">20</text>
+<line x1="515.00" y1="54.00" x2="515.00" y2="285.00" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="515.00" y="306.00" text-anchor="middle">30</text>
+<line x1="710.45" y1="54.00" x2="710.45" y2="285.00" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="710.45" y="306.00" text-anchor="middle">40</text>
+<line x1="85.00" y1="54.00" x2="85.00" y2="285.00" stroke="#182d3b" stroke-width="1" stroke-dasharray="none"/>
+<line x1="85.00" y1="285.00" x2="730.00" y2="285.00" stroke="#182d3b" stroke-width="1" stroke-dasharray="none"/>
+<text x="407.50" y="338.00" text-anchor="middle">Фактические вычисления Nf</text>
+<text x="21.00" y="169.50" text-anchor="middle" transform="rotate(-90 21 169.5)">Длина Lₖ · лог. шкала</text>
+<text x="85.00" y="23.00" text-anchor="start">Итоговая длина · f₃</text>
+<line x1="95.00" y1="41.00" x2="118.00" y2="41.00" stroke="#75408c" stroke-width="2.2" stroke-dasharray="9 4 2 4"/>
+<circle cx="106.00" cy="41.00" r="3.1" fill="#75408c"/>
+<text x="125.00" y="45.00" text-anchor="start">Сетка</text>
+<line x1="235.00" y1="41.00" x2="258.00" y2="41.00" stroke="#9c401e" stroke-width="2.2" stroke-dasharray="none"/>
+<circle cx="246.00" cy="41.00" r="3.1" fill="#9c401e"/>
+<text x="265.00" y="45.00" text-anchor="start">Дихотомия</text>
+<line x1="395.00" y1="41.00" x2="418.00" y2="41.00" stroke="#195a98" stroke-width="2.2" stroke-dasharray="8 4"/>
+<circle cx="406.00" cy="41.00" r="3.1" fill="#195a98"/>
+<text x="425.00" y="45.00" text-anchor="start">Золотое</text>
+<line x1="555.00" y1="41.00" x2="578.00" y2="41.00" stroke="#20715a" stroke-width="2.2" stroke-dasharray="2 4"/>
+<circle cx="566.00" cy="41.00" r="3.1" fill="#20715a"/>
+<text x="585.00" y="45.00" text-anchor="start">Фибоначчи</text>
+<polyline points="104.55,59.06 319.55,70.19 690.91,80.44" fill="none" stroke="#75408c" stroke-width="2.2" stroke-dasharray="9 4 2 4"/>
+<circle cx="104.55" cy="59.06" r="3.1" fill="#75408c"/>
+<circle cx="319.55" cy="70.19" r="3.1" fill="#75408c"/>
+<circle cx="690.91" cy="80.44" r="3.1" fill="#75408c"/>
+<polyline points="104.55,68.57 300.00,116.13 690.91,211.24" fill="none" stroke="#9c401e" stroke-width="2.2" stroke-dasharray="none"/>
+<circle cx="104.55" cy="68.57" r="3.1" fill="#9c401e"/>
+<circle cx="300.00" cy="116.13" r="3.1" fill="#9c401e"/>
+<circle cx="690.91" cy="211.24" r="3.1" fill="#9c401e"/>
+<polyline points="124.09,79.66 319.55,145.70 710.45,277.78" fill="none" stroke="#195a98" stroke-width="2.2" stroke-dasharray="8 4"/>
+<circle cx="124.09" cy="79.66" r="3.1" fill="#195a98"/>
+<circle cx="319.55" cy="145.70" r="3.1" fill="#195a98"/>
+<circle cx="710.45" cy="277.78" r="3.1" fill="#195a98"/>
+<polyline points="124.09,81.81 319.55,144.80 710.45,279.94" fill="none" stroke="#20715a" stroke-width="2.2" stroke-dasharray="2 4"/>
+<circle cx="124.09" cy="81.81" r="3.1" fill="#20715a"/>
+<circle cx="319.55" cy="144.80" r="3.1" fill="#20715a"/>
+<circle cx="710.45" cy="279.94" r="3.1" fill="#20715a"/>
+</g></svg>
+<svg x="0" y="350" width="760" height="350">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Noto Sans, sans-serif" font-size="14" fill="#182d3b">
+<line x1="85.00" y1="280.26" x2="730.00" y2="280.26" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="285.26" text-anchor="end">10⁻⁷</text>
+<line x1="85.00" y1="248.66" x2="730.00" y2="248.66" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="253.66" text-anchor="end">10⁻⁶</text>
+<line x1="85.00" y1="217.06" x2="730.00" y2="217.06" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="222.06" text-anchor="end">10⁻⁵</text>
+<line x1="85.00" y1="185.46" x2="730.00" y2="185.46" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="190.46" text-anchor="end">10⁻⁴</text>
+<line x1="85.00" y1="153.86" x2="730.00" y2="153.86" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="158.86" text-anchor="end">10⁻³</text>
+<line x1="85.00" y1="122.26" x2="730.00" y2="122.26" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="127.26" text-anchor="end">10⁻²</text>
+<line x1="85.00" y1="90.66" x2="730.00" y2="90.66" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="95.66" text-anchor="end">10⁻¹</text>
+<line x1="85.00" y1="59.06" x2="730.00" y2="59.06" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="64.06" text-anchor="end">1</text>
+<line x1="124.09" y1="54.00" x2="124.09" y2="285.00" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="124.09" y="306.00" text-anchor="middle">10</text>
+<line x1="319.55" y1="54.00" x2="319.55" y2="285.00" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="319.55" y="306.00" text-anchor="middle">20</text>
+<line x1="515.00" y1="54.00" x2="515.00" y2="285.00" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="515.00" y="306.00" text-anchor="middle">30</text>
+<line x1="710.45" y1="54.00" x2="710.45" y2="285.00" stroke="#d8e1e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="710.45" y="306.00" text-anchor="middle">40</text>
+<line x1="85.00" y1="54.00" x2="85.00" y2="285.00" stroke="#182d3b" stroke-width="1" stroke-dasharray="none"/>
+<line x1="85.00" y1="285.00" x2="730.00" y2="285.00" stroke="#182d3b" stroke-width="1" stroke-dasharray="none"/>
+<text x="407.50" y="338.00" text-anchor="middle">Фактические вычисления Nf</text>
+<text x="21.00" y="169.50" text-anchor="middle" transform="rotate(-90 21 169.5)">Длина Lₖ · лог. шкала</text>
+<text x="85.00" y="23.00" text-anchor="start">Итоговая длина · f₆</text>
+<line x1="95.00" y1="41.00" x2="118.00" y2="41.00" stroke="#75408c" stroke-width="2.2" stroke-dasharray="9 4 2 4"/>
+<circle cx="106.00" cy="41.00" r="3.1" fill="#75408c"/>
+<text x="125.00" y="45.00" text-anchor="start">Сетка</text>
+<line x1="235.00" y1="41.00" x2="258.00" y2="41.00" stroke="#9c401e" stroke-width="2.2" stroke-dasharray="none"/>
+<circle cx="246.00" cy="41.00" r="3.1" fill="#9c401e"/>
+<text x="265.00" y="45.00" text-anchor="start">Дихотомия</text>
+<line x1="395.00" y1="41.00" x2="418.00" y2="41.00" stroke="#195a98" stroke-width="2.2" stroke-dasharray="8 4"/>
+<circle cx="406.00" cy="41.00" r="3.1" fill="#195a98"/>
+<text x="425.00" y="45.00" text-anchor="start">Золотое</text>
+<line x1="555.00" y1="41.00" x2="578.00" y2="41.00" stroke="#20715a" stroke-width="2.2" stroke-dasharray="2 4"/>
+<circle cx="566.00" cy="41.00" r="3.1" fill="#20715a"/>
+<text x="585.00" y="45.00" text-anchor="start">Фибоначчи</text>
+<polyline points="104.55,59.06 300.00,70.19 710.45,80.44" fill="none" stroke="#75408c" stroke-width="2.2" stroke-dasharray="9 4 2 4"/>
+<circle cx="104.55" cy="59.06" r="3.1" fill="#75408c"/>
+<circle cx="300.00" cy="70.19" r="3.1" fill="#75408c"/>
+<circle cx="710.45" cy="80.44" r="3.1" fill="#75408c"/>
+<polyline points="104.55,68.57 300.00,116.13 690.91,211.24" fill="none" stroke="#9c401e" stroke-width="2.2" stroke-dasharray="none"/>
+<circle cx="104.55" cy="68.57" r="3.1" fill="#9c401e"/>
+<circle cx="300.00" cy="116.13" r="3.1" fill="#9c401e"/>
+<circle cx="690.91" cy="211.24" r="3.1" fill="#9c401e"/>
+<polyline points="124.09,79.66 319.55,145.70 710.45,277.78" fill="none" stroke="#195a98" stroke-width="2.2" stroke-dasharray="8 4"/>
+<circle cx="124.09" cy="79.66" r="3.1" fill="#195a98"/>
+<circle cx="319.55" cy="145.70" r="3.1" fill="#195a98"/>
+<circle cx="710.45" cy="277.78" r="3.1" fill="#195a98"/>
+<polyline points="124.09,78.75 319.55,144.80 710.45,276.88" fill="none" stroke="#20715a" stroke-width="2.2" stroke-dasharray="2 4"/>
+<circle cx="124.09" cy="78.75" r="3.1" fill="#20715a"/>
+<circle cx="319.55" cy="144.80" r="3.1" fill="#20715a"/>
+<circle cx="710.45" cy="276.88" r="3.1" fill="#20715a"/>
+</g></svg>
+</svg>

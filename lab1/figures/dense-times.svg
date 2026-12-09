@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="385" viewBox="0 0 760 385">
+<title>Время полного перебора</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Noto Sans, sans-serif" font-size="14" fill="#192d3a">
+<path d="M100.24,65.00 L100.24,320.00" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="100.24" y="341.00" text-anchor="middle" >100</text>
+<path d="M245.65,65.00 L245.65,320.00" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="245.65" y="341.00" text-anchor="middle" >300</text>
+<path d="M405.00,65.00 L405.00,320.00" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="405.00" y="341.00" text-anchor="middle" >1000</text>
+<path d="M550.41,65.00 L550.41,320.00" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="550.41" y="341.00" text-anchor="middle" >3000</text>
+<path d="M709.76,65.00 L709.76,320.00" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="709.76" y="341.00" text-anchor="middle" >10000</text>
+<path d="M85.00,308.41 L725.00,308.41" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="313.41" text-anchor="end" >1e-06</text>
+<path d="M85.00,275.29 L725.00,275.29" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="280.29" text-anchor="end" >1e-05</text>
+<path d="M85.00,242.18 L725.00,242.18" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="247.18" text-anchor="end" >0.0001</text>
+<path d="M85.00,209.06 L725.00,209.06" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="214.06" text-anchor="end" >0.001</text>
+<path d="M85.00,175.94 L725.00,175.94" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="180.94" text-anchor="end" >0.01</text>
+<path d="M85.00,142.82 L725.00,142.82" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="147.82" text-anchor="end" >0.1</text>
+<path d="M85.00,109.71 L725.00,109.71" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="114.71" text-anchor="end" >1</text>
+<path d="M85.00,76.59 L725.00,76.59" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="81.59" text-anchor="end" >10</text>
+<path d="M85.00,65.00 L85.00,320.00" fill="none" stroke="#192d3a" stroke-width="1" stroke-dasharray="none"/>
+<path d="M85.00,320.00 L725.00,320.00" fill="none" stroke="#192d3a" stroke-width="1" stroke-dasharray="none"/>
+<text x="85.00" y="24.00" text-anchor="start" >Время полного перебора</text>
+<text x="405.00" y="370.00" text-anchor="middle" >Модуль b · лог. шкала</text>
+<text x="22.00" y="193.00" text-anchor="middle" transform="rotate(-90 22 193)">Время, с · лог. шкала</text>
+<path d="M85.00,44.00 L109.00,44.00" fill="none" stroke="#175a92" stroke-width="2.3" stroke-dasharray="none"/>
+<text x="118.00" y="49.00" text-anchor="start" >count_naive</text>
+<polyline points="100.24,230.37 245.65,197.96 405.00,157.46 550.41,124.64 709.76,89.78" fill="none" stroke="#175a92" stroke-width="2.3" stroke-dasharray="none"/>
+<circle cx="100.24" cy="230.37" r="2.8" fill="#175a92"/>
+<circle cx="245.65" cy="197.96" r="2.8" fill="#175a92"/>
+<circle cx="405.00" cy="157.46" r="2.8" fill="#175a92"/>
+<circle cx="550.41" cy="124.64" r="2.8" fill="#175a92"/>
+<circle cx="709.76" cy="89.78" r="2.8" fill="#175a92"/>
+<path d="M290.00,44.00 L314.00,44.00" fill="none" stroke="#9b3d19" stroke-width="2.3" stroke-dasharray="8 4"/>
+<text x="323.00" y="49.00" text-anchor="start" >count_fastpow</text>
+<polyline points="100.24,261.11 245.65,241.55 405.00,217.36 550.41,197.71 709.76,179.16" fill="none" stroke="#9b3d19" stroke-width="2.3" stroke-dasharray="8 4"/>
+<circle cx="100.24" cy="261.11" r="2.8" fill="#9b3d19"/>
+<circle cx="245.65" cy="241.55" r="2.8" fill="#9b3d19"/>
+<circle cx="405.00" cy="217.36" r="2.8" fill="#9b3d19"/>
+<circle cx="550.41" cy="197.71" r="2.8" fill="#9b3d19"/>
+<circle cx="709.76" cy="179.16" r="2.8" fill="#9b3d19"/>
+<path d="M495.00,44.00 L519.00,44.00" fill="none" stroke="#20715a" stroke-width="2.3" stroke-dasharray="2 4"/>
+<text x="528.00" y="49.00" text-anchor="start" >count_iter</text>
+<polyline points="100.24,281.11 245.65,262.17 405.00,241.55 550.41,225.57 709.76,206.82" fill="none" stroke="#20715a" stroke-width="2.3" stroke-dasharray="2 4"/>
+<circle cx="100.24" cy="281.11" r="2.8" fill="#20715a"/>
+<circle cx="245.65" cy="262.17" r="2.8" fill="#20715a"/>
+<circle cx="405.00" cy="241.55" r="2.8" fill="#20715a"/>
+<circle cx="550.41" cy="225.57" r="2.8" fill="#20715a"/>
+<circle cx="709.76" cy="206.82" r="2.8" fill="#20715a"/>
+</g>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="385" viewBox="0 0 760 385">
+<title>Чувствительные точки</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Noto Sans, sans-serif" font-size="14" fill="#192d3a">
+<path d="M100.24,65.00 L100.24,320.00" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="100.24" y="341.00" text-anchor="middle" >2</text>
+<path d="M201.83,65.00 L201.83,320.00" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="201.83" y="341.00" text-anchor="middle" >10</text>
+<path d="M328.81,65.00 L328.81,320.00" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="328.81" y="341.00" text-anchor="middle" >20</text>
+<path d="M455.79,65.00 L455.79,320.00" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="455.79" y="341.00" text-anchor="middle" >30</text>
+<path d="M582.78,65.00 L582.78,320.00" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="582.78" y="341.00" text-anchor="middle" >40</text>
+<path d="M709.76,65.00 L709.76,320.00" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="709.76" y="341.00" text-anchor="middle" >50</text>
+<path d="M85.00,308.41 L725.00,308.41" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="313.41" text-anchor="end" >0</text>
+<path d="M85.00,262.05 L725.00,262.05" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="267.05" text-anchor="end" >20</text>
+<path d="M85.00,215.68 L725.00,215.68" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="220.68" text-anchor="end" >40</text>
+<path d="M85.00,169.32 L725.00,169.32" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="174.32" text-anchor="end" >60</text>
+<path d="M85.00,122.95 L725.00,122.95" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="127.95" text-anchor="end" >80</text>
+<path d="M85.00,76.59 L725.00,76.59" fill="none" stroke="#dce4e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="76.00" y="81.59" text-anchor="end" >100</text>
+<path d="M85.00,65.00 L85.00,320.00" fill="none" stroke="#192d3a" stroke-width="1" stroke-dasharray="none"/>
+<path d="M85.00,320.00 L725.00,320.00" fill="none" stroke="#192d3a" stroke-width="1" stroke-dasharray="none"/>
+<text x="85.00" y="24.00" text-anchor="start" >Чувствительные точки</text>
+<text x="405.00" y="370.00" text-anchor="middle" >Модуль b</text>
+<text x="22.00" y="193.00" text-anchor="middle" transform="rotate(-90 22 193)">Доля точек, %</text>
+<polyline points="100.24,76.59 112.94,76.59 125.63,91.08 138.33,85.86 151.03,102.35 163.73,104.98 176.43,123.68 189.13,108.07 201.83,104.41 214.52,97.67 227.22,128.11 239.92,94.42 252.62,116.80 265.32,149.74 278.02,127.30 290.71,99.85 303.41,109.50 316.11,95.21 328.81,138.60 341.51,144.40 354.21,98.14 366.90,91.93 379.60,118.04 392.30,104.04 405.00,109.85 417.70,114.43 430.40,119.76 443.10,88.99 455.79,124.24 468.49,110.60 481.19,144.28 493.89,129.81 506.59,118.10 519.29,154.56 531.98,144.74 544.68,97.59 557.38,112.55 570.08,143.96 582.78,147.59 595.48,98.79 608.17,124.43 620.87,104.67 633.57,135.74 646.27,161.19 658.97,97.95 671.67,86.14 684.37,116.33 697.06,117.53 709.76,126.94" fill="none" stroke="#175a92" stroke-width="2.3" stroke-dasharray="none"/>
+<circle cx="100.24" cy="76.59" r="2.8" fill="#175a92"/>
+<circle cx="112.94" cy="76.59" r="2.8" fill="#175a92"/>
+<circle cx="125.63" cy="91.08" r="2.8" fill="#175a92"/>
+<circle cx="138.33" cy="85.86" r="2.8" fill="#175a92"/>
+<circle cx="151.03" cy="102.35" r="2.8" fill="#175a92"/>
+<circle cx="163.73" cy="104.98" r="2.8" fill="#175a92"/>
+<circle cx="176.43" cy="123.68" r="2.8" fill="#175a92"/>
+<circle cx="189.13" cy="108.07" r="2.8" fill="#175a92"/>
+<circle cx="201.83" cy="104.41" r="2.8" fill="#175a92"/>
+<circle cx="214.52" cy="97.67" r="2.8" fill="#175a92"/>
+<circle cx="227.22" cy="128.11" r="2.8" fill="#175a92"/>
+<circle cx="239.92" cy="94.42" r="2.8" fill="#175a92"/>
+<circle cx="252.62" cy="116.80" r="2.8" fill="#175a92"/>
+<circle cx="265.32" cy="149.74" r="2.8" fill="#175a92"/>
+<circle cx="278.02" cy="127.30" r="2.8" fill="#175a92"/>
+<circle cx="290.71" cy="99.85" r="2.8" fill="#175a92"/>
+<circle cx="303.41" cy="109.50" r="2.8" fill="#175a92"/>
+<circle cx="316.11" cy="95.21" r="2.8" fill="#175a92"/>
+<circle cx="328.81" cy="138.60" r="2.8" fill="#175a92"/>
+<circle cx="341.51" cy="144.40" r="2.8" fill="#175a92"/>
+<circle cx="354.21" cy="98.14" r="2.8" fill="#175a92"/>
+<circle cx="366.90" cy="91.93" r="2.8" fill="#175a92"/>
+<circle cx="379.60" cy="118.04" r="2.8" fill="#175a92"/>
+<circle cx="392.30" cy="104.04" r="2.8" fill="#175a92"/>
+<circle cx="405.00" cy="109.85" r="2.8" fill="#175a92"/>
+<circle cx="417.70" cy="114.43" r="2.8" fill="#175a92"/>
+<circle cx="430.40" cy="119.76" r="2.8" fill="#175a92"/>
+<circle cx="443.10" cy="88.99" r="2.8" fill="#175a92"/>
+<circle cx="455.79" cy="124.24" r="2.8" fill="#175a92"/>
+<circle cx="468.49" cy="110.60" r="2.8" fill="#175a92"/>
+<circle cx="481.19" cy="144.28" r="2.8" fill="#175a92"/>
+<circle cx="493.89" cy="129.81" r="2.8" fill="#175a92"/>
+<circle cx="506.59" cy="118.10" r="2.8" fill="#175a92"/>
+<circle cx="519.29" cy="154.56" r="2.8" fill="#175a92"/>
+<circle cx="531.98" cy="144.74" r="2.8" fill="#175a92"/>
+<circle cx="544.68" cy="97.59" r="2.8" fill="#175a92"/>
+<circle cx="557.38" cy="112.55" r="2.8" fill="#175a92"/>
+<circle cx="570.08" cy="143.96" r="2.8" fill="#175a92"/>
+<circle cx="582.78" cy="147.59" r="2.8" fill="#175a92"/>
+<circle cx="595.48" cy="98.79" r="2.8" fill="#175a92"/>
+<circle cx="608.17" cy="124.43" r="2.8" fill="#175a92"/>
+<circle cx="620.87" cy="104.67" r="2.8" fill="#175a92"/>
+<circle cx="633.57" cy="135.74" r="2.8" fill="#175a92"/>
+<circle cx="646.27" cy="161.19" r="2.8" fill="#175a92"/>
+<circle cx="658.97" cy="97.95" r="2.8" fill="#175a92"/>
+<circle cx="671.67" cy="86.14" r="2.8" fill="#175a92"/>
+<circle cx="684.37" cy="116.33" r="2.8" fill="#175a92"/>
+<circle cx="697.06" cy="117.53" r="2.8" fill="#175a92"/>
+<circle cx="709.76" cy="126.94" r="2.8" fill="#175a92"/>
+</g>
+</svg>
